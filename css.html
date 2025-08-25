@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="light">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="A concise, student-friendly guide to Full-Stack Development, HTML, CSS, JavaScript, and Bootstrap.">
+  <title>CSS • WebDev Guide</title>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+  <link href="assets/style.css" rel="stylesheet" />
+</head>
+<body class="d-flex flex-column min-vh-100">
+<nav class="navbar navbar-expand-lg bg-body-tertiary border-bottom sticky-top">
+  <div class="container">
+    <a class="navbar-brand d-flex align-items-center gap-2" href="index.html">
+      <i class="bi bi-braces-asterisk"></i>
+      <span class="fw-bold">WebDev Guide</span>
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav" aria-controls="nav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="nav">
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="fullstackdevelopment.html">Full‑Stack Dev</a></li>
+        <li class="nav-item"><a class="nav-link" href="html.html">HTML</a></li>
+        <li class="nav-item"><a class="nav-link" href="css.html">CSS</a></li>
+        <li class="nav-item"><a class="nav-link" href="js.html">JavaScript</a></li>
+        <li class="nav-item"><a class="nav-link" href="bootstrap.html">Bootstrap</a></li>
+      </ul>
+      <div class="d-flex align-items-center gap-2 ms-lg-3">
+        <button id="themeToggle" class="btn btn-sm btn-outline-primary" type="button" title="Toggle theme">
+          <i class="bi bi-sun-fill me-1"></i><span class="d-none d-sm-inline">Theme</span>
+        </button>
+      </div>
+    </div>
+  </div>
+</nav>
+
+
+<header class="py-5 bg-gradient hero">
+  <div class="container">
+    <div class="row align-items-center g-4">
+      <div class="col-lg-7">
+        <h1 class="display-5 fw-bold d-flex align-items-center gap-3">
+          <i class="bi bi-filetype-css"></i> CSS (Cascading Style Sheets)
+        </h1>
+        <p class="lead text-body-secondary">Style your pages and create responsive layouts.</p>
+      </div>
+      <div class="col-lg-5">
+        <div class="ratio ratio-16x9 rounded-4 shadow-sm overflow-hidden">
+          <!-- Lightweight SVG illustration -->
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice">
+            <defs>
+              <linearGradient id="g" x1="0" x2="1" y1="0" y2="1">
+                <stop offset="0%" stop-color="currentColor" stop-opacity=".15"/>
+                <stop offset="100%" stop-color="currentColor" stop-opacity=".05"/>
+              </linearGradient>
+            </defs>
+            <rect width="800" height="450" fill="url(#g)"></rect>
+            <g fill="currentColor" opacity=".2">
+              <circle cx="120" cy="120" r="60"></circle>
+              <circle cx="240" cy="220" r="40"></circle>
+              <circle cx="420" cy="160" r="70"></circle>
+              <circle cx="620" cy="300" r="90"></circle>
+            </g>
+          </svg>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main class="container my-5">
+  <div class="row g-5">
+    <div class="col-lg-8">
+      <h2 class="h4">Core ideas</h2>
+      <ul>
+        <li><strong>Selectors</strong> target elements; <strong>specificity</strong> decides what wins.</li>
+        <li>Use modern layout: <strong>Flexbox</strong> (1D) and <strong>Grid</strong> (2D).</li>
+        <li>Responsive design with <code>@media</code> queries and fluid units.</li>
+        <li>Prefer utility classes to keep CSS small and maintainable.</li>
+      </ul>
+
+      <h3 class="h5 mt-4">Flexbox example</h3>
+      <div class="d-flex gap-2 flex-wrap example-border p-3 rounded">
+        <div class="p-3 bg-primary-subtle rounded-3">Item A</div>
+        <div class="p-3 bg-primary-subtle rounded-3">Item B</div>
+        <div class="p-3 bg-primary-subtle rounded-3">Item C</div>
+      </div>
+
+      <h3 class="h5 mt-4">Grid example</h3>
+      <div class="row g-2">
+        <div class="col-4"><div class="p-3 bg-success-subtle rounded-3 text-center">1</div></div>
+        <div class="col-4"><div class="p-3 bg-success-subtle rounded-3 text-center">2</div></div>
+        <div class="col-4"><div class="p-3 bg-success-subtle rounded-3 text-center">3</div></div>
+      </div>
+
+      <h3 class="h5 mt-4">Custom CSS snippet</h3>
+      <pre class="code-sample"><code>/* Center a card and add a soft shadow */
+.card.centered {
+  margin-inline: auto;
+  max-width: 560px;
+  box-shadow: 0 10px 30px rgba(0,0,0,.08);
+}</code></pre>
+    </div>
+
+    <aside class="col-lg-4">
+      <div class="card sticky-top" style="top: 5rem;">
+        <div class="card-body">
+          <h4 class="h6">Best practices</h4>
+          <ul class="small ps-3">
+            <li>Use variables (custom properties) for theme colors.</li>
+            <li>Keep selectors short and avoid <code>!important</code>.</li>
+            <li>Group related styles and document complex ones.</li>
+          </ul>
+        </div>
+      </div>
+    </aside>
+  </div>
+</main>
+
+<footer class="mt-auto border-top">
+  <div class="container py-4 small text-muted d-flex justify-content-between align-items-center">
+    <span>© 2025 WebDev Guide • Built with Bootstrap</span>
+    <a href="#" id="backToTop" class="text-decoration-none"><i class="bi bi-arrow-up-circle"></i> Back to top</a>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="assets/script.js"></script>
+</body>
+</html>

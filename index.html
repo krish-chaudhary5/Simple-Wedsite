@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="light">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="A concise, student-friendly guide to Full-Stack Development, HTML, CSS, JavaScript, and Bootstrap.">
+  <title>Home • WebDev Guide</title>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+  <link href="assets/style.css" rel="stylesheet" />
+</head>
+<body class="d-flex flex-column min-vh-100">
+<nav class="navbar navbar-expand-lg bg-body-tertiary border-bottom sticky-top">
+  <div class="container">
+    <a class="navbar-brand d-flex align-items-center gap-2" href="index.html">
+      <i class="bi bi-braces-asterisk"></i>
+      <span class="fw-bold">WebDev Guide</span>
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav" aria-controls="nav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="nav">
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="fullstackdevelopment.html">Full‑Stack Dev</a></li>
+        <li class="nav-item"><a class="nav-link" href="html.html">HTML</a></li>
+        <li class="nav-item"><a class="nav-link" href="css.html">CSS</a></li>
+        <li class="nav-item"><a class="nav-link" href="js.html">JavaScript</a></li>
+        <li class="nav-item"><a class="nav-link" href="bootstrap.html">Bootstrap</a></li>
+      </ul>
+      <div class="d-flex align-items-center gap-2 ms-lg-3">
+        <button id="themeToggle" class="btn btn-sm btn-outline-primary" type="button" title="Toggle theme">
+          <i class="bi bi-sun-fill me-1"></i><span class="d-none d-sm-inline">Theme</span>
+        </button>
+      </div>
+    </div>
+  </div>
+</nav>
+
+
+<header class="py-5 bg-gradient hero">
+  <div class="container">
+    <div class="row align-items-center g-4">
+      <div class="col-lg-7">
+        <h1 class="display-5 fw-bold d-flex align-items-center gap-3">
+          <i class="bi bi-magic"></i> Welcome to WebDev Guide
+        </h1>
+        <p class="lead text-body-secondary">A student-friendly, multi‑page site explaining the core web technologies and how they fit together.</p>
+      </div>
+      <div class="col-lg-5">
+        <div class="ratio ratio-16x9 rounded-4 shadow-sm overflow-hidden">
+          <!-- Lightweight SVG illustration -->
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice">
+            <defs>
+              <linearGradient id="g" x1="0" x2="1" y1="0" y2="1">
+                <stop offset="0%" stop-color="currentColor" stop-opacity=".15"/>
+                <stop offset="100%" stop-color="currentColor" stop-opacity=".05"/>
+              </linearGradient>
+            </defs>
+            <rect width="800" height="450" fill="url(#g)"></rect>
+            <g fill="currentColor" opacity=".2">
+              <circle cx="120" cy="120" r="60"></circle>
+              <circle cx="240" cy="220" r="40"></circle>
+              <circle cx="420" cy="160" r="70"></circle>
+              <circle cx="620" cy="300" r="90"></circle>
+            </g>
+          </svg>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main class="container my-5">
+  <section class="mb-5">
+    <div class="row g-4 align-items-center">
+      <div class="col-lg-8">
+        <h2 class="h3 mb-3">What you'll learn</h2>
+        <p class="mb-2">This site covers five key topics you must know to build modern websites:</p>
+        <ul class="list-group list-group-flush">
+          <li class="list-group-item"><strong>Full‑Stack Development</strong>: how the front end and back end work together.</li>
+          <li class="list-group-item"><strong>HTML</strong>: the structure and meaning of your content.</li>
+          <li class="list-group-item"><strong>CSS</strong>: the look and layout (colors, spacing, responsive design).</li>
+          <li class="list-group-item"><strong>JavaScript</strong>: interactivity and logic in the browser.</li>
+          <li class="list-group-item"><strong>Bootstrap</strong>: a popular CSS+JS UI framework to move faster.</li>
+        </ul>
+      </div>
+      <div class="col-lg-4">
+        <div class="card shadow-sm">
+          <div class="card-body">
+            <h3 class="h5"><i class="bi bi-lightbulb"></i> Tip</h3>
+            <p class="mb-0">Click any card below to open a detailed guide. Use the Theme button to switch light/dark modes.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="mb-5">
+    <div class="d-flex justify-content-between align-items-center mb-3 flex-wrap gap-3">
+      <h2 class="h3 mb-0">Start exploring</h2>
+      <div class="input-group w-auto">
+        <span class="input-group-text"><i class="bi bi-search"></i></span>
+        <input id="cardFilter" class="form-control" placeholder="Filter topics (e.g., grid, DOM, forms)">
+      </div>
+    </div>
+    <div class="row g-4" id="topicCards">
+      <div class="col-md-6 col-lg-4 topic-card" data-keywords="server client api database devops">
+        <div class="card h-100 hover-card">
+          <div class="card-body d-flex flex-column">
+            <div class="d-flex align-items-center gap-2 mb-2">
+              <i class="bi bi-diagram-3 fs-4"></i><h3 class="h5 mb-0">Full‑Stack Development</h3>
+            </div>
+            <p class="text-body-secondary flex-grow-1">Understand front end vs. back end, APIs, databases, and deployment.</p>
+            <a class="btn btn-primary mt-2 align-self-start" href="fullstackdevelopment.html">Open guide</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4 topic-card" data-keywords="semantic tags forms accessibility seo">
+        <div class="card h-100 hover-card">
+          <div class="card-body d-flex flex-column">
+            <div class="d-flex align-items-center gap-2 mb-2">
+              <i class="bi bi-filetype-html fs-4"></i><h3 class="h5 mb-0">HTML</h3>
+            </div>
+            <p class="text-body-secondary flex-grow-1">Structure pages with semantic elements, links, images, tables & forms.</p>
+            <a class="btn btn-primary mt-2 align-self-start" href="html.html">Open guide</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4 topic-card" data-keywords="selectors flexbox grid responsive animation">
+        <div class="card h-100 hover-card">
+          <div class="card-body d-flex flex-column">
+            <div class="d-flex align-items-center gap-2 mb-2">
+              <i class="bi bi-filetype-css fs-4"></i><h3 class="h5 mb-0">CSS</h3>
+            </div>
+            <p class="text-body-secondary flex-grow-1">Style content with selectors, the cascade, Flexbox, Grid & media queries.</p>
+            <a class="btn btn-primary mt-2 align-self-start" href="css.html">Open guide</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4 topic-card" data-keywords="dom events functions variables fetch">
+        <div class="card h-100 hover-card">
+          <div class="card-body d-flex flex-column">
+            <div class="d-flex align-items-center gap-2 mb-2">
+              <i class="bi bi-filetype-js fs-4"></i><h3 class="h5 mb-0">JavaScript</h3>
+            </div>
+            <p class="text-body-secondary flex-grow-1">Add logic & interactivity: variables, functions, DOM, events and fetch.</p>
+            <a class="btn btn-primary mt-2 align-self-start" href="js.html">Open guide</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4 topic-card" data-keywords="components grid utilities forms">
+        <div class="card h-100 hover-card">
+          <div class="card-body d-flex flex-column">
+            <div class="d-flex align-items-center gap-2 mb-2">
+              <i class="bi bi-bootstrap-fill fs-4"></i><h3 class="h5 mb-0">Bootstrap</h3>
+            </div>
+            <p class="text-body-secondary flex-grow-1">Use ready‑made responsive components & utilities to build faster.</p>
+            <a class="btn btn-primary mt-2 align-self-start" href="bootstrap.html">Open guide</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="mb-5">
+    <h2 class="h3">Mini Quiz</h2>
+    <p class="text-body-secondary">Test yourself—answers reveal on click.</p>
+    <div class="accordion" id="quiz">
+      <div class="accordion-item">
+        <h2 class="accordion-header" id="q1h">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#q1">Q1: Which technology controls page layout?</button>
+        </h2>
+        <div id="q1" class="accordion-collapse collapse" data-bs-parent="#quiz">
+          <div class="accordion-body">Mostly <strong>CSS</strong> (with layout models like Flexbox & Grid).</div>
+        </div>
+      </div>
+      <div class="accordion-item">
+        <h2 class="accordion-header" id="q2h">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#q2">Q2: What does the DOM represent?</button>
+        </h2>
+        <div id="q2" class="accordion-collapse collapse" data-bs-parent="#quiz">
+          <div class="accordion-body">The <strong>Document Object Model</strong>, a tree of nodes that JS can read & change.</div>
+        </div>
+      </div>
+      <div class="accordion-item">
+        <h2 class="accordion-header" id="q3h">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#q3">Q3: What is an API?</button>
+        </h2>
+        <div id="q3" class="accordion-collapse collapse" data-bs-parent="#quiz">
+          <div class="accordion-body">An <strong>Application Programming Interface</strong>—a contract for software to talk to other software.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="mt-auto border-top">
+  <div class="container py-4 small text-muted d-flex justify-content-between align-items-center">
+    <span>© 2025 WebDev Guide • Built with Bootstrap</span>
+    <a href="#" id="backToTop" class="text-decoration-none"><i class="bi bi-arrow-up-circle"></i> Back to top</a>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="assets/script.js"></script>
+</body>
+</html>
